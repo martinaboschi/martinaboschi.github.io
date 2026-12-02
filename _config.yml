@@ -7,12 +7,12 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "en-US"
+locale                   : "en-UK"
 site_theme               : "default" # Currently available options are "default", "air"
 title                    : "Martina Boschi"
 title_separator          : "-"
 name                     : &name "Martina"
-description              : &description "PhD Candidate @ USI"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "PhD Candidate @ USI, Research Assistant in Network Data Science @ Imperial College London"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://martinaboschi.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,11 +26,11 @@ author:
   avatar           : "martina.png"
   name             : "Martina Boschi"
   pronouns         : "she/her"  
-  bio              : "PhD Candidate @ USI"
-  location         : "Switzerland🇨🇭"
-  employer         : "Università della Svizzera italiana"
+  bio              : "PhD Candidate @ USI, Research Assistant in Network Data Science @ ICL"
+  location         : "London 🇬🇧"
+  employer         : "Imperial College London"
   uri              : # URL
-  email            : "martina.boschi@usi.ch" 
+  email            : "martinaboschi95@gmail.com" 
 
   # Academic websites
   academia         : # URL
